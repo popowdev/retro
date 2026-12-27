@@ -1,56 +1,76 @@
-name: Signaler un bug
-description: Aide-nous à reproduire un problème dans RETRO.
-title: "[Bug] "
-labels: ["bug"]
+name: Report a bug
+description: Help us reproduce a problem in RETRO.
+title: '[Bug] '
+labels:
+- bug
 body:
-  - type: markdown
-    attributes:
-      value: "Ce ticket sera public. Masque les pseudos et identifiants. Ne joins ni logs complets ni fichiers de configuration."
-  - type: input
-    id: version
-    attributes:
-      label: Version de RETRO
-      placeholder: "6.2.8 Beta"
-    validations:
-      required: true
-  - type: dropdown
-    id: windows
-    attributes:
-      label: Version de Windows
-      options: ["Windows 11", "Windows 10", "Autre"]
-  - type: dropdown
-    id: area
-    attributes:
-      label: Partie concernée
-      options: ["MMR et rangs", "Résultats et abandons", "Overlay et Studio", "OBS", "Installation et mises à jour", "Autre"]
-    validations:
-      required: true
-  - type: textarea
-    id: steps
-    attributes:
-      label: Comment reproduire le problème ?
-      placeholder: "1. Je rejoins le groupe…"
-    validations:
-      required: true
-  - type: textarea
-    id: result
-    attributes:
-      label: Que vois-tu et qu’attendais-tu ?
-      description: Précise si cela arrive systématiquement.
-    validations:
-      required: true
-  - type: dropdown
-    id: playlist
-    attributes:
-      label: Mode de jeu
-      options: ["1v1", "2v2", "3v3", "Autre ou hors match"]
-  - type: dropdown
-    id: role
-    attributes:
-      label: Rôle dans le groupe
-      options: ["Solo", "Chef", "Membre", "Changement de chef en session"]
-  - type: textarea
-    id: rating
-    attributes:
-      label: Si le problème concerne le MMR
-      description: Indique le MMR en jeu et dans RETRO, le délai, la présence du symbole ≈, la source et le résultat du bouton Actualiser. Précise Epic ou Steam sans identifiant.
+- type: markdown
+  attributes:
+    value: This report is public. Remove names and IDs. Do not upload complete logs
+      or settings files.
+- type: input
+  id: version
+  attributes:
+    label: RETRO version
+    placeholder: 6.2.8 Beta
+  validations:
+    required: true
+- type: dropdown
+  id: windows
+  attributes:
+    label: Windows version
+    options:
+    - Windows 11
+    - Windows 10
+    - Other
+- type: dropdown
+  id: area
+  attributes:
+    label: Affected feature
+    options:
+    - MMR and ranks
+    - Match results and forfeits
+    - Overlay and Studio
+    - OBS
+    - Installation and updates
+    - Other
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: How can we reproduce this?
+    placeholder: 1. Join a party…
+  validations:
+    required: true
+- type: textarea
+  id: result
+  attributes:
+    label: What happened and what did you expect?
+    description: How often does this happen?
+  validations:
+    required: true
+- type: dropdown
+  id: playlist
+  attributes:
+    label: Playlist
+    options:
+    - 1v1
+    - 2v2
+    - 3v3
+    - Other or outside a match
+- type: dropdown
+  id: role
+  attributes:
+    label: Party role
+    options:
+    - Solo
+    - Leader
+    - Member
+    - Leadership changed during the session
+- type: textarea
+  id: rating
+  attributes:
+    label: MMR details
+    description: Include in-game and RETRO ratings, elapsed time, the ≈ indicator,
+      source, platform and what happened after Refresh. Omit account IDs.

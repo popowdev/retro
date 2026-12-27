@@ -1,13 +1,13 @@
-# Aider à améliorer RETRO
+# Help improve RETRO
 
-Cherche d’abord dans les [tickets existants](https://github.com/popowdev/retro/issues?q=is%3Aissue). Si tu retrouves le même problème, ajoute les étapes ou informations qui manquent. Un 👍 permet aussi de soutenir une idée.
+[Search existing issues](https://github.com/popowdev/retro/issues?q=is%3Aissue) before opening a new one. Add missing steps to an existing report or react with 👍 to support an idea.
 
-Pour un nouveau sujet, choisis [le formulaire adapté](https://github.com/popowdev/retro/issues/new/choose). Un seul problème ou une seule proposition par ticket, en français ou en anglais.
+For a new topic, [choose a form](https://github.com/popowdev/retro/issues/new/choose). Keep each issue focused on one problem or suggestion.
 
-## Avant de publier
+## Before posting
 
-- Masque les pseudos, identifiants Epic et Steam, chemins personnels, messages privés et adresses privées de tes sources OBS.
-- Ne joins aucun journal complet, fichier de configuration, archive, exécutable ou secret. Une courte description et une capture recadrée suffisent généralement.
-- Pour une vulnérabilité ou une fuite, suis [la procédure privée](SECURITY.md).
+- Hide player names, Epic and Steam IDs, personal paths, private messages and OBS source URLs.
+- Never attach full logs, configuration files, archives, executables or credentials. A short description and a cropped screenshot are usually enough.
+- Follow the [private reporting process](SECURITY.md) for security issues.
 
-Les contributions attendues ici portent sur les retours de jeu et la documentation publique. Le développement du logiciel est séparé de ce dépôt.
+We welcome player feedback and public documentation improvements. Application development takes place separately.

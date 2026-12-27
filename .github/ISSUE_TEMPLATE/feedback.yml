@@ -1,16 +1,21 @@
-name: Donner un avis
-description: Partage ton expérience de la bêta.
-title: "[Avis] "
+name: Share feedback
+description: Tell us about your experience with the beta.
+title: '[Feedback] '
 body:
-  - type: dropdown
-    id: score
-    attributes:
-      label: Ton expérience globale
-      options: ["5 sur 5", "4 sur 5", "3 sur 5", "2 sur 5", "1 sur 5"]
-  - type: textarea
-    id: experience
-    attributes:
-      label: Qu’est-ce qui te plaît et que pourrait-on améliorer ?
-      description: Ton avis est public. Évite les informations personnelles.
-    validations:
-      required: true
+- type: dropdown
+  id: score
+  attributes:
+    label: Overall experience
+    options:
+    - 5 out of 5
+    - 4 out of 5
+    - 3 out of 5
+    - 2 out of 5
+    - 1 out of 5
+- type: textarea
+  id: experience
+  attributes:
+    label: What do you like and what could we improve?
+    description: Your feedback is public. Leave out personal details.
+  validations:
+    required: true

@@ -1,18 +1,17 @@
-# Notes de version
+# Patch notes
 
-[Télécharger la version disponible](https://popow.fr/) · [Retour à l’accueil](README.md)
+[Download RETRO 6.2.8 Beta for Windows](https://popow.fr/retro/Retro-6.2.8-Beta.zip) · [Website](https://popow.fr/) · [Report a bug](https://github.com/popowdev/retro/issues/new?template=bug.yml)
 
 ## 6.2.8 Beta
 
-- En groupe, seul un relevé de ton propre compte peut confirmer ton MMR.
-- Dans **Réglages → Relier un JSON**, tu peux utiliser une source locale. RETRO vérifie le compte, le mode, la date et le nombre de matchs.
-- RETRO ne capture plus ton écran.
-- Le relais d’équipe expérimental est facultatif. Il concerne le résultat collectif en 2v2 et 3v3 et dépend de la disponibilité du service. Il ne valide ni le MMR ni le bilan personnel.
+- Party MMR confirmation now uses your own account. You can also link a local JSON file in Settings.
+- RETRO no longer captures your screen.
+- The optional team relay can report the team result in 2v2 and 3v3 when the service is available. It cannot confirm your personal MMR.
 
 ## 6.2.6 Beta
 
-Les relevés BLAST sans date ou sans match joué sont ignorés. La lecture d’écran expérimentale proposée dans cette version a ensuite été retirée.
+- RETRO ignores BLAST readings without a date or a match played. The experimental screen reader introduced here was later removed.
 
 ## 6.2.0 Beta
 
-Le Studio permet de personnaliser l’overlay. Le bilan de session détaille les résultats par mode. Une source locale permet l’affichage dans OBS. Les mises à jour sont vérifiées par signature.
+- Customize your overlay in Studio, review session stats by playlist, add the overlay to OBS and receive signed updates.

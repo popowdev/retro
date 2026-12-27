@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Aide et communauté
-    url: https://discord.gg/fG9m97mB9B
-    about: Pose une question sur l’installation, le suivi ou OBS.
-  - name: Signaler une vulnérabilité en privé
-    url: https://github.com/popowdev/retro/blob/main/SECURITY.md
-    about: Lis la procédure avant de partager des détails sensibles.
+- name: Community support
+  url: https://discord.gg/fG9m97mB9B
+  about: Get help with setup, tracking or OBS.
+- name: Report a security issue privately
+  url: https://github.com/popowdev/retro/blob/main/SECURITY.md
+  about: Read this policy before sharing sensitive details.

@@ -1,7 +1,7 @@
-# Signaler une vulnérabilité
+# Reporting a vulnerability
 
-Ne publie pas les détails dans les Issues, les pull requests ou un salon Discord public.
+Do not disclose vulnerabilities in public issues, pull requests or Discord channels.
 
-Si GitHub affiche **Security → Report a vulnerability**, utilise ce formulaire privé. Sinon, rejoins le [Discord du projet](https://discord.gg/fG9m97mB9B) et demande à un responsable un canal privé sans donner de détails en public.
+If **Security → Report a vulnerability** is available on GitHub, use the private form. Otherwise, join the [project Discord](https://discord.gg/fG9m97mB9B) and ask a moderator for a private channel without sharing sensitive details.
 
-Indique la version concernée, l’impact observé et des étapes minimales pour reproduire le problème. Ne transmets jamais de mot de passe, de jeton ou de clé privée.
+Include the affected version, impact and minimal steps to reproduce. Never send passwords, tokens or private keys.

@@ -1,23 +1,24 @@
-name: Proposer une fonctionnalité
-description: Explique ce qui te serait utile en jeu.
-title: "[Idée] "
-labels: ["enhancement"]
+name: Request a feature
+description: Explain what you would like to do in RETRO.
+title: '[Feature] '
+labels:
+- enhancement
 body:
-  - type: textarea
-    id: situation
-    attributes:
-      label: Dans quelle situation en aurais-tu besoin ?
-      description: Ne partage aucune donnée personnelle.
-    validations:
-      required: true
-  - type: textarea
-    id: idea
-    attributes:
-      label: Que devrait faire RETRO ?
-      placeholder: Décris le résultat souhaité avec un exemple.
-    validations:
-      required: true
-  - type: textarea
-    id: alternatives
-    attributes:
-      label: Comment fais-tu aujourd’hui ?
+- type: textarea
+  id: situation
+  attributes:
+    label: When would this be useful?
+    description: Leave out personal information.
+  validations:
+    required: true
+- type: textarea
+  id: idea
+  attributes:
+    label: What should RETRO do?
+    placeholder: Describe the desired result with an example.
+  validations:
+    required: true
+- type: textarea
+  id: alternatives
+  attributes:
+    label: How do you handle this today?
