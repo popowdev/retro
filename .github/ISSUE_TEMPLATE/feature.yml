@@ -1,0 +1,23 @@
+name: Proposer une fonctionnalité
+description: Explique ce qui te serait utile en jeu.
+title: "[Idée] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: situation
+    attributes:
+      label: Dans quelle situation en aurais-tu besoin ?
+      description: Ne partage aucune donnée personnelle.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Que devrait faire RETRO ?
+      placeholder: Décris le résultat souhaité avec un exemple.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Comment fais-tu aujourd’hui ?
