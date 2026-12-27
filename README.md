@@ -2,7 +2,7 @@
 
 **Track your session without leaving the pitch.** RETRO is a customizable Windows overlay for Rocket League. Follow your MMR by playlist, wins, losses and streaks, then bring your overlay into OBS.
 
-[**Download RETRO**](https://popow.fr/) · [Patch notes](CHANGELOG.md) · [Discord](https://discord.gg/fG9m97mB9B)
+[**Download RETRO**](https://popow.fr/) · [Patch notes](CHANGELOG.md) · [Discord](https://discord.gg/6sWXjf8Ajq)
 
 ## Getting started
 
@@ -20,7 +20,7 @@ To update, open **System → Check now**. RETRO verifies the update signature an
 | Suggest a feature | [Submit a feature request](https://github.com/popowdev/retro/issues/new?template=feature.yml) |
 | Rate the beta | [Share feedback](https://github.com/popowdev/retro/issues/new?template=feedback.yml) |
 | Track a known problem | [Browse issues](https://github.com/popowdev/retro/issues) |
-| Get help | [Read the FAQ](https://popow.fr/#aide) or [join Discord](https://discord.gg/fG9m97mB9B) |
+| Get help | [Read the FAQ](https://popow.fr/#aide) or [join Discord](https://discord.gg/6sWXjf8Ajq) |
 
 **Unexpected MMR?** Check the selected playlist and profile. The ≈ symbol means a reading is pending confirmation. BLAST may take time to publish results. If the discrepancy persists, include your party role, playlist and time since the match in your report.
 
